@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**rxshfxsh/rxshfxsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rishwana! 👋
 
-Here are some ideas to get you started:
+🎓 **BSc (Hons) Computer Science | Second Class Honours (Upper Division)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Engineering, Data Analytics, and Data Engineering.
+
+🌱 Currently strengthening my skills in Python, SQL, Java, Git, and Data Structures & Algorithms.
+
+### 🛠️ Tech Stack
+Python • SQL • JavaScript • React Native • Firebase • Git
+
+### 🚀 Featured Project
+**[SG Flood Sense](https://github.com/rxshfxsh/cm3070-fyp-final-code)** — A flash-flood preparedness mobile application built using Expo React Native and Firebase.
+
+### 📫 Connect with Me
+[LinkedIn](https://www.linkedin.com/)
+  
