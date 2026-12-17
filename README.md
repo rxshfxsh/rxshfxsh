@@ -15,4 +15,13 @@ Python • SQL • JavaScript • React Native • Firebase • Git
 
 ### 📫 Connect with Me
 [LinkedIn](https://www.linkedin.com/)
+
+### 🐋 My GitHub Journey
+
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/rxshfxsh/rxshfxsh/output/tulkun/tulkun.gif" width="640" alt="Git-Tulkun swimming whale" />
+  </a>
+</p>
+  
   
