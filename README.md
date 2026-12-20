@@ -1,8 +1,8 @@
 # Hi, I'm Rishwana! 👋🏻
 
-🎓 **BSc (Hons) Computer Science | Second Class Honours (Upper Division)**
+🎓 **BSc (Hons) Computer Science
 
-🏫 University of London | Singapore Institute of Management
+🏫 University of London
 
 📍 Based in Singapore
 
@@ -127,9 +127,16 @@ and entry-level opportunities in:
 ---
 
 ## 📫 Connect with Me
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishwana-bharvin)
 
 ---
+
+### 🐋 My GitHub Journey
+
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/rxshfxsh/rxshfxsh/output/tulkun/tulkun.gif" width="640" alt="Git-Tulkun swimming whale" />
+  </a>
+</p>
 
 ### 🐋 My GitHub Journey
