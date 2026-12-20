@@ -1,6 +1,6 @@
 # Hi, I'm Rishwana! 👋🏻
 
-🎓 **BSc (Hons) Computer Science
+🎓 **BSc (Hons) Computer Science**
 
 🏫 University of London
 
