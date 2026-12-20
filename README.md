@@ -138,5 +138,3 @@ and entry-level opportunities in:
     <img src="https://raw.githubusercontent.com/rxshfxsh/rxshfxsh/output/tulkun/tulkun.gif" width="640" alt="Git-Tulkun swimming whale" />
   </a>
 </p>
-
-### 🐋 My GitHub Journey
